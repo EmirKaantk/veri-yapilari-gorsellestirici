@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; }
+body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+.satir { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .75rem; }
+input, select, button { font-size: 1rem; padding: .5rem .75rem; }
+#alan { display: flex; gap: .4rem; flex-wrap: wrap; min-height: 3rem; }
+#alan.stack { flex-direction: column-reverse; flex-wrap: nowrap; width: 12rem; }
+.kutu { border: 2px solid #3b82f6; border-radius: .4rem; padding: .6rem 1rem; text-align: center; animation: gel .25s ease-out; }
+.kutu small { display: block; opacity: .7; }
+@keyframes gel { from { opacity: 0; transform: scale(.7); } }

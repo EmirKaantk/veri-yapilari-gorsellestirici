@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veri Yapıları Görselleştirici</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Veri Yapıları Görselleştirici</h1>
+<div class="satir">
+  <label>Yapı
+    <select id="tur">
+      <option value="stack">Stack (yığın)</option>
+      <option value="queue">Queue (kuyruk)</option>
+    </select>
+  </label>
+</div>
+<form id="form" class="satir">
+  <input id="deger" maxlength="8" placeholder="Değer" aria-label="Değer" autocomplete="off">
+  <button id="ekle"></button>
+  <button id="cikar" type="button"></button>
+  <button id="temizle" type="button">Temizle</button>
+</form>
+<p id="mesaj" aria-live="polite"></p>
+<p id="aciklama"></p>
+<div id="alan"></div>
+<script src="app.js"></script>
+</body>
+</html>
